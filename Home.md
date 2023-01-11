@@ -7,7 +7,7 @@ IPC has the name **server_connection** and in declared statically in the same fi
 
 ## Example build process
 
-> <i class="fa-solid fa-circle-info"></i> Each KasperskyOS app should have three layers of sources:
+> &#f05a; Each KasperskyOS app should have three layers of sources:
 > 1. Functional code sources
 > 2. Process declarations (for building IPC communications)
 > 3. Security policy (for controlling IPC communications)
